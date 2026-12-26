@@ -1,0 +1,14 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
